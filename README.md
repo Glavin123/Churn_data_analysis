@@ -41,7 +41,9 @@ If images are not present in the repo or the path is incorrect, GitHub will show
 ### Summary Dashboard
 
 <p align="center">
-  <img src="images/summary_dashboard.png" alt="Summary Dashboard" width="800">
+
+  <img width="1430" height="809" alt="Screenshot 2025-11-12 183321" src="https://github.com/user-attachments/assets/b388b9ca-51b2-453d-8c85-057a6aa55c26" />
+
 </p>
 
 *Caption: Summary view showing churn trends and key metrics.*
@@ -49,7 +51,8 @@ If images are not present in the repo or the path is incorrect, GitHub will show
 ### Prediction Dashboard
 
 <p align="center">
-  <img src="images/prediction_dashboard.png" alt="Prediction Dashboard" width="800">
+  <img width="1425" height="801" alt="Screenshot 2025-11-12 183413" src="https://github.com/user-attachments/assets/5cd122a5-7c66-4dc1-b013-a5cb110243a1" />
+
 </p>
 
 *Caption: Prediction analysis integrating model output (`Joined Prediction Data.csv`) to surface high-risk customers.*
